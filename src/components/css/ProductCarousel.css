@@ -1,0 +1,116 @@
+.product-carousel-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+.product-carousel-section .section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.product-carousel-section .section-title h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+.product-card {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin: 0 10px;
+}
+.product-image {
+    position: relative;
+    margin-bottom: 15px;
+}
+.product-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.sale-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.product-info h3 {
+    font-size: 16px;
+    color: #333;
+    margin: 0 0 10px 0;
+    height: 40px; 
+}
+.price-box .current-price {
+    font-weight: bold;
+    color: #c0392b;
+    font-size: 18px;
+}
+.price-box .old-price {
+    margin-left: 10px;
+    text-decoration: line-through;
+    color: #999;
+}
+/* Bọc slider trong một div để định vị các nút mũi tên */
+.product-slider-wrapper {
+    position: relative;
+}
+/* Định dạng chung cho cả 2 nút mũi tên */
+.slick-arrow {
+    background-color: white;
+    color: #333;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    display: flex !important; 
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+.slick-arrow:hover {
+    background-color: #f1f1f1;
+    color: #000;
+}
+.slick-arrow::before {
+    /* Xóa icon mũi tên mặc định của thư viện */
+    content: '' !important; 
+}
+/* Định vị cho nút Previous (Lui) */
+.slick-prev {
+    left: -20px; 
+}
+
+/* Định vị cho nút Next (Tới) */
+.slick-next {
+    right: -20px; 
+}
+/* Làm mờ nút khi không thể bấm được (ở slide đầu hoặc cuối) */
+.slick-disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+/* CSS để đảm bảo icon trong nút mũi tên luôn hiển thị */
+.slick-arrow svg {
+    font-size: 16px;    
+    color: #333333;     
+    display: block !important;
+    height: 1em !important;
+    width: 1em !important;
+  }
+/* Hiệu ứng zoom */
+.product-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}

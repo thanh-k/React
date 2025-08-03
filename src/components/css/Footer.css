@@ -1,0 +1,137 @@
+/* -- BIẾN MÀU SẮC -- */
+:root {
+    --footer-bg: #6a943d;
+    --footer-copyright-bg: #547630;
+    --footer-text: #e8f5e9;
+    --footer-heading-text: #ffffff;
+  }
+  
+  /* -- FONT CHUNG -- */
+  .new-site-footer {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+  }
+  
+  .footer-main-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 15px;
+  }
+  
+  .footer-column {
+    flex: 1;
+    min-width: 250px; /* Cho phép các cột xuống dòng trên màn hình nhỏ */
+  }
+  
+  .footer-column h3 {
+    color: var(--footer-heading-text);
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+  
+  .footer-column p {
+    margin-top: 0;
+  }
+  
+  .footer-column a {
+    color: var(--footer-text);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-column a:hover {
+    color: var(--footer-heading-text);
+  }
+  
+  /* Danh sách liên hệ */
+  .contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .contact-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .contact-icon {
+    font-size: 16px;
+    margin-top: 4px; /* Căn icon với dòng đầu tiên của text */
+    flex-shrink: 0; /* Không để icon bị co lại */
+  }
+  
+  .contact-list .working-hours {
+    font-size: 13px;
+    color: var(--footer-text);
+    opacity: 0.9;
+    margin: 4px 0 0 0;
+  }
+  
+  /* Danh sách link có dấu chấm */
+  .link-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .link-list li {
+    padding: 5px 0;
+    position: relative;
+    padding-left: 15px; /* Tạo khoảng trống cho dấu chấm */
+  }
+  
+  .link-list li::before {
+    content: '●'; /* Ký tự dấu chấm */
+    font-size: 8px; /* Kích thước dấu chấm */
+    position: absolute;
+    left: 0;
+    top: 11px; /* Căn giữa dấu chấm với text */
+  }
+  
+  /* Thanh copyright dưới cùng */
+  .footer-copyright-bar {
+    background-color: var(--footer-copyright-bg);
+    padding: 15px 0;
+    font-size: 14px;
+  }
+  
+  .copyright-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Cho phép xuống dòng trên màn hình nhỏ */
+    gap: 10px;
+  }
+  
+  .copyright-text {
+    margin: 0;
+  }
+  
+  .copyright-text b {
+    color: var(--footer-heading-text);
+  }
+  
+  .copyright-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+  }

@@ -1,0 +1,37 @@
+.hero-section {
+    padding: 20px 0;
+    background-color: #f9f9f9;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    gap: 30px;
+}
+
+.hero-sidebar {
+    width: 300px; 
+    flex-shrink: 0; 
+}
+
+.hero-slider {
+    flex-grow: 1;
+    width: 100%;
+}
+
+.slider-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.hero-slider {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-sidebar {
+  position: relative;
+  z-index: 10;
+}

@@ -1,0 +1,88 @@
+/* UserForm.css */
+.form-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f8fb;
+}
+
+.form-card {
+  background: #fff;
+  padding: 32px 32px 24px 32px;
+  border-radius: 18px;
+  box-shadow: 0 6px 36px rgba(0,0,0,0.11), 0 1.5px 4px rgba(0,0,0,0.09);
+  width: 100%;
+  max-width: 360px;
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #379237;
+  margin-bottom: 24px;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #d4e7c5;
+  border-radius: 8px;
+  background: #f6fff3;
+  font-size: 16px;
+  outline: none;
+  transition: border-color .2s;
+}
+
+.form-card input:focus {
+  border-color: #379237;
+  background: #e7ffd9;
+}
+
+.form-card button {
+  width: 100%;
+  padding: 12px;
+  background: #379237;
+  color: #fff;
+  font-size: 17px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 4px;
+  transition: background .18s;
+}
+
+.form-card button:hover {
+  background: #21562b;
+}
+
+.form-card .form-footer {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.form-card .form-footer a {
+  color: #379237;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.form-card .form-footer a:hover {
+  text-decoration: underline;
+}
+
+.form-card .error {
+  color: #d43f3a;
+  font-size: 14px;
+  margin: 6px 0 0 0;
+  text-align: center;
+}
+
+.form-card .success {
+  color: #379237;
+  font-size: 14px;
+  margin: 6px 0 0 0;
+  text-align: center;
+}

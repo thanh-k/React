@@ -1,0 +1,89 @@
+.profile-container {
+  max-width: 460px;
+  margin: 36px auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 0 8px #e3e3e3;
+  padding: 28px 32px;
+}
+
+.profile-avatar {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.avatar-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #6bc55b;
+  box-shadow: 0 2px 10px #b1dfb0;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+.avatar-img:hover {
+  box-shadow: 0 0 20px #52a352;
+}
+
+.profile-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.profile-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 17px;
+}
+.profile-table td:first-child {
+  width: 120px;
+  color: #888;
+}
+.profile-container {
+  max-width: 440px;
+  margin: 36px auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 3px 16px #0001;
+  padding: 36px 30px;
+}
+.profile-avatar {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.avatar-img {
+  width: 104px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2.5px solid #44ad5c;
+  background: #f3f3f3;
+  margin-bottom: 8px;
+}
+.profile-table table {
+  width: 100%;
+  margin-bottom: 0;
+}
+.profile-table td {
+  padding: 8px 4px;
+}
+.edit-btn, .save-btn, .cancel-btn {
+  padding: 7px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s;
+}
+.edit-btn, .save-btn { background: #44ad5c; color: #fff; }
+.cancel-btn { background: #bbb; color: #222; margin-left: 10px; }
+.edit-btn:hover, .save-btn:hover { background: #318748; }
+.cancel-btn:hover { background: #999; }
+.profile-table input {
+  width: 98%;
+  padding: 7px 9px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}

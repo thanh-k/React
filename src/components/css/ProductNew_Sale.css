@@ -1,0 +1,174 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.product-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 32px 0 20px 0;
+    color: #22223b;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+}
+
+@media (min-width: 600px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (min-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* CARD SẢN PHẨM */
+.product-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(60,60,100,0.07);
+    padding: 16px 14px 18px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.22s, transform 0.25s;
+    position: relative;
+    overflow: hidden;
+}
+.product-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 24px rgba(220,40,60,0.13);
+}
+
+.product-image {
+    width: 100%;
+    min-height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 16px;
+}
+.product-image img {
+    max-width: 100%;
+    max-height: 130px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #faf9f6;
+}
+.sale-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #e74c3c;
+    color: white;
+    font-size: 13px;
+    padding: 2px 9px;
+    border-radius: 10px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.product-info {
+    width: 100%;
+    text-align: center;
+}
+.product-info h3 {
+    font-size: 1.07rem;
+    color: #333;
+    font-weight: 500;
+    margin: 0 0 10px 0;
+    min-height: 38px;
+    line-height: 1.2;
+}
+
+.price-box {
+    margin-top: 6px;
+}
+.current-price {
+    font-weight: bold;
+    color: #c0392b;
+    font-size: 1.12rem;
+}
+.old-price {
+    margin-left: 8px;
+    text-decoration: line-through;
+    color: #aaa;
+    font-size: 0.97rem;
+}
+
+/* Nút icon trong card (tùy thêm/ẩn) */
+.card-btn {
+    background: #0d6efd;
+    color: #fff;
+    border: none;
+    padding: 7px 11px;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 0 4px;
+    transition: background 0.15s;
+}
+.card-btn:hover {
+    background: #00317c;
+}
+/* ProductNew_Sale.css */
+
+/* Áp dụng cho khung sản phẩm (ProductCard) */
+.product-card-zoom {
+  transition: transform 0.2s cubic-bezier(0.36,0.66,0.04,1), box-shadow 0.2s;
+  box-shadow: 0 2px 10px rgba(30,40,80,0.05);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.product-card-zoom:hover {
+  transform: scale(1.045);
+  z-index: 2;
+  box-shadow: 0 8px 32px 0 rgba(30,40,80,0.12), 0 1.5px 3px 0 rgba(100,120,200,0.08);
+  border: 1px solid #0e8df1;
+}
+/* Hiển thị slider trượt không bị ẩn */
+.slick-slider {
+  overflow: visible;
+}
+
+.slick-list {
+  overflow: visible;
+}
+
+/* Mũi tên điều hướng trái/phải */
+.slick-arrow {
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 1000;
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  background: #ffffff;
+  padding: 6px 12px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease;
+}
+
+.slick-arrow:hover {
+  background: #34d14e;
+}
+
+.slick-prev {
+  left: 0;
+}
+
+.slick-next {
+  right: 0;
+}
